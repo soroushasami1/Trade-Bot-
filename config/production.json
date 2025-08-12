@@ -1,0 +1,5 @@
+{
+    "MONGO_URI": "${MONGO_MAIN}",
+    "TELEGRAM_BOT" : "${TELEGRAM_BOT}",
+    "DATA" : "adasdasd"
+}

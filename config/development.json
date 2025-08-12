@@ -1,0 +1,5 @@
+{
+    "MONGO_URI": "${MONGO_LOCAL}",
+    "TELEGRAM_BOT" : "${TELEGRAM_BOT_TEST}",
+    "DATA" : "zxmcmzxc"
+}
